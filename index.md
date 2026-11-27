@@ -7,13 +7,13 @@ title: Professional Portfolio
 
 I am a supply chain professional with more than 18 years of experience in **strategic sourcing, contract management, technology investments, governance, and risk management**.
 
-I am currently pursuing a **Master of Science in Supply Chain Analytics** at California State University San Marcos. My goal is to combine analytics with my professional experience to improve supply chain decisions, investment planning, and contract performance.
+I am currently pursuing a **Master of Science in Supply Chain Analytics** at California State University San Marcos. My goal is to combine analytics with my professional experience to improve supply chain decisions, capital investment planning, and contract performance.
 
 ### What Drives Me
 
-I am motivated by complex business problems that require both analytical discipline and practical judgment. Throughout my career, I have worked across strategic contracts, sourcing and procurement, technology investments, and governance. I enjoy turning large amounts of contractual information into clear recommendations that leaders can use to make responsible decisions.
+With over 18 years in sourcing, contracts, technology investments, and governance, I have seen how difficult it can be to make decisions when information is scattered or incomplete. What drives me is the opportunity to organize that information, identify what matters, and turn it into practical recommendations.
 
-My graduate studies are expanding that foundation through Python, SQL, Power BI, ERP systems, and data visualization. I am especially interested in applying these tools to supply chain planning, contract performance, risk management, and process improvement.
+I am studying supply chain analytics and building skills in Python, SQL, Power BI, and data visualization to add stronger analytical tools to that experience. My goal is to combine business judgment with data and technology to support clearer decisions, better planning, and measurable improvement.
 
 ## Professional Experience
 
