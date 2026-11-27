@@ -2,3 +2,12 @@
 ---
 
 @import "jekyll-theme-minimal";
+
+/* Keep the sidebar portrait compact and consistent with the portfolio layout. */
+header img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  object-position: center 32%;
+  border-radius: 4px;
+}
