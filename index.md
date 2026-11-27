@@ -19,19 +19,19 @@ My graduate studies are expanding that foundation through Python, SQL, Power BI,
 
 ### BC Transit
 
-**Senior Capital Portfolio Lead**
+**Senior Capital Strategist**
 
 - Led analysis and planning for a **$47 million annual technology capital portfolio** and a ten-year capital plan.
 - Monitored technology, fleet, and facilities projects and prepared executive-level portfolio reports.
 
 ### Government of British Columbia — Ministry of Technology
 
-**Senior Contract Management Analyst**
+**Senior Contract & Sourcing Lead**
 
 - Managed **$1.6 billion in technology sourcing and contract management** for a 12-member public-sector consortium.
 - Evaluated contract performance, KPIs, procurement proposals, and forecasting scenarios.
-- Modernized a contract data system tracking more than **2,000 contractual obligations each quarter**.
-- Initiated a data-transformation project to modernize spend analysis and demand planning.
+- Modernized contract data system tracking more than **2,000 contractual obligations each quarter**.
+- Initiated data-transformation project to modernize spend analysis and demand planning.
 
 ### Camosun College and Royal Roads University
 
@@ -39,7 +39,7 @@ My graduate studies are expanding that foundation through Python, SQL, Power BI,
 
 - Managed budgets, purchasing, contracts, grants, assets, policies, partnership analysis, and government briefing materials.
 
-### Global Operations and Strategic Contract Leadership
+### Global Strategic Contract Leadership
 
 **DuPont | Reliance Life | HSBC | Apollo Hospitals**
 
