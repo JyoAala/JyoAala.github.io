@@ -135,4 +135,4 @@ I practiced filtering rows, creating columns, grouping by SKU, applying several 
 
 ## AI assistance disclosure
 
-I used ChatGPT to help organize the two submitted notebooks into one notebook and to edit the Markdown for this portfolio. The dataset, cleaning decisions, code, and calculations come from our submitted Assignments 1 and 2. I reviewed the combined notebook and ran all cells before publishing it.
+I used ChatGPT to review the Markdown for this portfolio. The dataset, cleaning decisions, code, and calculations are from our submitted Assignments 1 and 2. 
