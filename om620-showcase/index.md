@@ -1,9 +1,9 @@
 ---
 layout: default
-title: OM 620 Inventory Analysis and Safety Stock
+title: Inventory Analysis and Safety Stock Modeling
 ---
 
-# OM 620 Inventory Analysis and Safety Stock
+# Inventory Analysis and Safety Stock Modeling
 
 ## Project overview
 
