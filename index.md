@@ -79,6 +79,12 @@ I documented the process I followed to build and publish this professional portf
 
 [View my step-by-step e-portfolio guide](portfolio-guide/)
 
+### Inventory Analysis and Safety Stock
+
+I combined my OM 620 Assignments 1 and 2 into one project showing the data-cleaning, data-transformation, and safety-stock calculation steps.
+
+[View my OM 620 Inventory Analysis and Safety Stock project](om620-showcase/)
+
 ## Connect With Me
 
 - [GitHub](https://github.com/JyoAala)
