@@ -23,11 +23,11 @@ I developed a three-part Advanced Visual Analytics project that moves from busin
 
 [View my Transportation Cost Estimation and Forecasting project](om621-showcase/)
 
-### Inventory Analysis and Safety Stock Modeling
+### Inventory Analysis and Safety Stock Modelling
 
 I combined my OM 620 Assignments 1 and 2 into one project showing the data-cleaning, data-transformation, and safety-stock calculation steps.
 
-[View my Inventory Analysis and Safety Stock Modeling project](om620-showcase/)
+[View my Inventory Analysis and Safety Stock Modelling project](om620-showcase/)
 
 ### E-Portfolio Development Guide
 
