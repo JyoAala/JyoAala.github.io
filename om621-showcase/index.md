@@ -111,4 +111,4 @@ The work also showed me that an estimation or forecasting result depends on the 
 
 ## AI assistance disclosure
 
-I used ChatGPT to help review and organize the Markdown for this portfolio presentation. The business case, code, analysis, visualizations, and findings are from my OM 621 assignments. 
+I used ChatGPT to review the Markdown for this portfolio presentation. The business case, code, analysis, visualizations, and findings are from my OM 621 assignments. 
