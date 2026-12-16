@@ -15,6 +15,26 @@ With over 18 years in sourcing, contracts, technology investments, and governanc
 
 I am studying supply chain analytics and building skills in Python, SQL, Power BI, and data visualization to add stronger analytical tools to that experience. My goal is to combine business judgment with data and technology to support clearer decisions, better planning, and measurable improvement.
 
+## Completed Projects
+
+### Transportation Cost Estimation and Forecasting
+
+I developed a three-part Advanced Visual Analytics project that moves from business storytelling and a storyboard to Python analysis and an interactive Power BI dashboard for transportation costs, invoice delays, and forecasting.
+
+[View my Transportation Cost Estimation and Forecasting project](om621-showcase/)
+
+### Inventory Analysis and Safety Stock Modeling
+
+I combined my OM 620 Assignments 1 and 2 into one project showing the data-cleaning, data-transformation, and safety-stock calculation steps.
+
+[View my Inventory Analysis and Safety Stock Modeling project](om620-showcase/)
+
+### E-Portfolio Development Guide
+
+I documented the process I followed to build and publish this professional portfolio using GitHub Pages, Markdown, Jekyll, and the Minimal theme.
+
+[View my step-by-step e-portfolio guide](portfolio-guide/)
+
 ## Professional Experience
 
 ### BC Transit
@@ -70,20 +90,6 @@ Areas of study include supply chain analytics, data visualization, Python, R, Po
 - **Analytics and reporting:** Python, SQL, Power BI, Excel, and Microsoft Project
 - **Enterprise systems:** SAP S/4HANA, PeopleSoft, JD Edwards, Ariba, and SharePoint
 - **Business expertise:** Strategic sourcing, procurement, contract lifecycle management, governance, compliance, risk management, and process improvement
-
-## Completed Projects
-
-### E-Portfolio Development Guide
-
-I documented the process I followed to build and publish this professional portfolio using GitHub Pages, Markdown, Jekyll, and the Minimal theme.
-
-[View my step-by-step e-portfolio guide](portfolio-guide/)
-
-### Inventory Analysis and Safety Stock Modeling
-
-I combined my OM 620 Assignments 1 and 2 into one project showing the data-cleaning, data-transformation, and safety-stock calculation steps.
-
-[View my Inventory Analysis and Safety Stock Modeling project](om620-showcase/)
 
 ## Connect With Me
 
